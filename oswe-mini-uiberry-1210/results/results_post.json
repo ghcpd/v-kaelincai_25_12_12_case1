@@ -1,0 +1,55 @@
+{
+  "tests": [
+    {
+      "name": "test_healthy_path",
+      "outcome": "passed",
+      "details": {
+        "appointment_id": "fd317d68-8454-4b6a-8dca-8414f6a5385e",
+        "status": "SCHEDULED",
+        "published": 1
+      }
+    },
+    {
+      "name": "test_idempotency",
+      "outcome": "passed",
+      "details": {
+        "appointment_id": "d9a62019-5fae-4c39-b363-e850dca195b5",
+        "calendar_calls": 1,
+        "published": 1
+      }
+    },
+    {
+      "name": "test_retry_then_success",
+      "outcome": "passed",
+      "details": {
+        "retries": 2,
+        "calendar_calls": 3
+      }
+    },
+    {
+      "name": "test_circuit_breaker_opens_on_timeouts",
+      "outcome": "passed",
+      "details": {
+        "note": "exception_thrown",
+        "error": "circuit open"
+      }
+    },
+    {
+      "name": "test_compensation_on_permanent_failure",
+      "outcome": "passed",
+      "details": {
+        "appointment_id": "1a4bfc7c-e012-4274-96a0-028015e1c34e",
+        "outbox_len": 1
+      }
+    }
+  ],
+  "metrics": {
+    "total_tests": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  "aggregates": {
+    "note": "Run covers healthy,idempotency,retry,circuit,compensation cases"
+  },
+  "exitstatus": 0
+}
