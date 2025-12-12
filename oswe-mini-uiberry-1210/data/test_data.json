@@ -1,0 +1,27 @@
+[
+  {
+    "name": "healthy_immediate",
+    "mode": "immediate",
+    "description": "Calendar returns immediate success"
+  },
+  {
+    "name": "idempotency_case",
+    "mode": "immediate",
+    "description": "Same idempotency key repeated"
+  },
+  {
+    "name": "transient_then_success",
+    "mode": "transient-2",
+    "description": "Calendar fails twice then succeeds"
+  },
+  {
+    "name": "timeout_then_circuit",
+    "mode": "timeout",
+    "description": "Calendar times out causing circuit breaker to open"
+  },
+  {
+    "name": "permanent_failure",
+    "mode": "permanent",
+    "description": "Calendar returns permanent failure requiring compensation"
+  }
+]
