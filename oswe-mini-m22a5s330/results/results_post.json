@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "nodeid": "tests/test_integration.py::test_normal_schedule",
+      "outcome": "passed",
+      "duration": 2.0364167999941856
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_idempotency_replay",
+      "outcome": "passed",
+      "duration": 2.0183607999933884
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_calendar_timeout_marks_failed",
+      "outcome": "passed",
+      "duration": 4.027663399989251
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_calendar_failure_compensation",
+      "outcome": "passed",
+      "duration": 2.0044667000183836
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_cancel_scheduled",
+      "outcome": "passed",
+      "duration": 4.0621710999985225
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_circuit_breaker_opens_after_failures",
+      "outcome": "passed",
+      "duration": 2.0169272999919485
+    },
+    {
+      "nodeid": "tests/test_observability.py::test_logs_have_appointment_ids",
+      "outcome": "passed",
+      "duration": 0.10104940002202056
+    },
+    {
+      "nodeid": "tests/test_observability.py::test_sensitive_masking",
+      "outcome": "passed",
+      "duration": 0.0008515999943483621
+    }
+  ]
+}
