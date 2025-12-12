@@ -1,0 +1,94 @@
+# structured logs will be appended here by test run
+{"ts": 1765503803.6133542, "level": "INFO", "msg": "test", "payload": {"ssn": "***REDACTED***", "user": "u"}}
+{"ts": 1765503827.9913127, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "66ca0358-a973-4871-b9bd-bff7344c586c", "event_id": "da687a39-e772-47b3-8aea-01bab7361d69"}}
+{"ts": 1765503827.9913127, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "66ca0358-a973-4871-b9bd-bff7344c586c", "status": "scheduled"}}
+{"ts": 1765503830.0077856, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "beffea1d-a43b-455d-908a-893b822158c0", "event_id": "f57b6b84-0dd6-468b-aead-259c94d8ef85"}}
+{"ts": 1765503830.0077856, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "beffea1d-a43b-455d-908a-893b822158c0", "status": "scheduled"}}
+{"ts": 1765503830.0077856, "level": "INFO", "msg": "idempotent_replay", "payload": {"idempotency_key": "idem-abc-123", "appointment_id": "beffea1d-a43b-455d-908a-893b822158c0"}}
+{"ts": 1765503834.0407536, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "7797441f-f9d7-4f7e-8198-65633822cd04", "error": "HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2)"}}
+{"ts": 1765503834.0407536, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "7797441f-f9d7-4f7e-8198-65633822cd04", "status": "failed"}}
+{"ts": 1765503836.0577242, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "873bc327-813a-4c78-9a78-e27e7e802d15", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765503836.0577242, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "873bc327-813a-4c78-9a78-e27e7e802d15", "status": "failed"}}
+{"ts": 1765503838.074597, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "7568d247-4765-408f-afdb-92a2757dbc20", "event_id": "494a7379-b3ff-4920-8476-15b8186a87b4"}}
+{"ts": 1765503838.074597, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "7568d247-4765-408f-afdb-92a2757dbc20", "status": "scheduled"}}
+{"ts": 1765503840.0909429, "level": "INFO", "msg": "appointment_canceled", "payload": {"appointment_id": "7568d247-4765-408f-afdb-92a2757dbc20"}}
+{"ts": 1765503842.1229458, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "810b959c-d1b2-4765-978e-07b448d8e213", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765503842.1239445, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "810b959c-d1b2-4765-978e-07b448d8e213", "status": "failed"}}
+{"ts": 1765503842.1249442, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "d7e03cb2-ac41-47cb-b72e-7006aa0454e5"}}
+{"ts": 1765503842.1249442, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "d7e03cb2-ac41-47cb-b72e-7006aa0454e5", "status": "failed"}}
+{"ts": 1765503842.1249442, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "14402824-b267-4ebd-9f49-150fe807c2c7"}}
+{"ts": 1765503842.1249442, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "14402824-b267-4ebd-9f49-150fe807c2c7", "status": "failed"}}
+{"ts": 1765503842.1249442, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "ac1fd476-4b9f-4638-a60f-6f19d8fc90da"}}
+{"ts": 1765503842.1249442, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "ac1fd476-4b9f-4638-a60f-6f19d8fc90da", "status": "failed"}}
+{"ts": 1765503842.1249442, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "a1bfc9e4-ccfa-48dd-acc9-30cb1504cdc1"}}
+{"ts": 1765503842.1249442, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "a1bfc9e4-ccfa-48dd-acc9-30cb1504cdc1", "status": "failed"}}
+{"ts": 1765503842.2316773, "level": "INFO", "msg": "test", "payload": {"ssn": "***REDACTED***", "user": "u"}}
+{"ts": 1765504007.658085, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "4f99f1be-d78b-433e-b7ab-bbe3ca84fda8", "event_id": "a695aa2b-eb9c-4bed-998a-e6bb64fb7560"}}
+{"ts": 1765504007.658085, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "4f99f1be-d78b-433e-b7ab-bbe3ca84fda8", "status": "scheduled"}}
+{"ts": 1765504009.6767766, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "9f1d1763-fff5-4b47-800c-84d513232d0c", "event_id": "d717b340-06ea-49c6-98de-8d21136561e5"}}
+{"ts": 1765504009.6784124, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "9f1d1763-fff5-4b47-800c-84d513232d0c", "status": "scheduled"}}
+{"ts": 1765504009.6804183, "level": "INFO", "msg": "idempotent_replay", "payload": {"idempotency_key": "idem-abc-123", "appointment_id": "9f1d1763-fff5-4b47-800c-84d513232d0c"}}
+{"ts": 1765504013.6919112, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "095ecf01-6952-4cbe-9c17-d182fdb0f18b", "error": "HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2)"}}
+{"ts": 1765504013.6929138, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "095ecf01-6952-4cbe-9c17-d182fdb0f18b", "status": "failed"}}
+{"ts": 1765504015.724211, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "184ef58c-5f76-48bb-8004-5357410dd30d", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765504015.725215, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "184ef58c-5f76-48bb-8004-5357410dd30d", "status": "failed"}}
+{"ts": 1765504017.7365434, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "65cb0558-359f-45ce-b13d-d24a86f64f41", "event_id": "fdbd06ae-eecd-490d-83c0-a6b58caac2a0"}}
+{"ts": 1765504017.7380495, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "65cb0558-359f-45ce-b13d-d24a86f64f41", "status": "scheduled"}}
+{"ts": 1765504019.7410803, "level": "INFO", "msg": "appointment_canceled", "payload": {"appointment_id": "65cb0558-359f-45ce-b13d-d24a86f64f41"}}
+{"ts": 1765504021.7578812, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "c1319768-5ca5-4ed9-bddd-f7c95798b113", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765504021.7578812, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "c1319768-5ca5-4ed9-bddd-f7c95798b113", "status": "failed"}}
+{"ts": 1765504021.7578812, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "18125a62-cab7-46e5-b84e-72ce6e0fd615"}}
+{"ts": 1765504021.7578812, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "18125a62-cab7-46e5-b84e-72ce6e0fd615", "status": "failed"}}
+{"ts": 1765504021.7759137, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "bf311067-2673-4493-9bcd-6142452cd4a0"}}
+{"ts": 1765504021.7759137, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "bf311067-2673-4493-9bcd-6142452cd4a0", "status": "failed"}}
+{"ts": 1765504021.7759137, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "71c30d79-8c32-461f-aea1-c3f351867e06"}}
+{"ts": 1765504021.7759137, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "71c30d79-8c32-461f-aea1-c3f351867e06", "status": "failed"}}
+{"ts": 1765504021.7759137, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "62e5f302-f19c-4110-86c0-8b7060e10448"}}
+{"ts": 1765504021.7759137, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "62e5f302-f19c-4110-86c0-8b7060e10448", "status": "failed"}}
+{"ts": 1765504021.8848565, "level": "INFO", "msg": "test", "payload": {"ssn": "***REDACTED***", "user": "u"}}
+{"ts": 1765504305.7254107, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "39b1f73e-4136-4e71-971a-e57d3c1eae30", "event_id": "a4aa4860-c026-408e-8740-3b6ac9c80af2"}}
+{"ts": 1765504305.7254107, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "39b1f73e-4136-4e71-971a-e57d3c1eae30", "status": "scheduled"}}
+{"ts": 1765504307.7311308, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "23529c40-8910-4eeb-8784-dcc95293f9a8", "event_id": "d09cee2c-8320-47ef-98d0-393d01238fc8"}}
+{"ts": 1765504307.7311308, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "23529c40-8910-4eeb-8784-dcc95293f9a8", "status": "scheduled"}}
+{"ts": 1765504307.7311308, "level": "INFO", "msg": "idempotent_replay", "payload": {"idempotency_key": "idem-abc-123", "appointment_id": "23529c40-8910-4eeb-8784-dcc95293f9a8"}}
+{"ts": 1765504311.743068, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "77d6d257-d0df-4c51-a8b0-5ea98dd0febb", "error": "HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2)"}}
+{"ts": 1765504311.7457507, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "77d6d257-d0df-4c51-a8b0-5ea98dd0febb", "status": "failed"}}
+{"ts": 1765504313.7767222, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "bcb97dee-5ec3-41fb-b567-e7f5809a364e", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765504313.7767222, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "bcb97dee-5ec3-41fb-b567-e7f5809a364e", "status": "failed"}}
+{"ts": 1765504315.7941926, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "7ff4c926-03b2-40a3-ab18-ed4dc1405e0e", "event_id": "2a32652f-f586-40b7-8743-a87d977b2f31"}}
+{"ts": 1765504315.797129, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "7ff4c926-03b2-40a3-ab18-ed4dc1405e0e", "status": "scheduled"}}
+{"ts": 1765504317.8278358, "level": "INFO", "msg": "appointment_canceled", "payload": {"appointment_id": "7ff4c926-03b2-40a3-ab18-ed4dc1405e0e"}}
+{"ts": 1765504319.846497, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "de2978f1-5754-47a0-a15d-399ca7bb443d", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765504319.8495007, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "de2978f1-5754-47a0-a15d-399ca7bb443d", "status": "failed"}}
+{"ts": 1765504319.8505013, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "8c674b82-94ba-41b4-a80a-f5d79373d206"}}
+{"ts": 1765504319.852499, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "8c674b82-94ba-41b4-a80a-f5d79373d206", "status": "failed"}}
+{"ts": 1765504319.8596764, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "4d7c122f-5b3a-406e-b518-bda1687d7099"}}
+{"ts": 1765504319.860674, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "4d7c122f-5b3a-406e-b518-bda1687d7099", "status": "failed"}}
+{"ts": 1765504319.8616724, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "36d6fbc3-7170-43b7-96f9-b75b2544105a"}}
+{"ts": 1765504319.8616724, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "36d6fbc3-7170-43b7-96f9-b75b2544105a", "status": "failed"}}
+{"ts": 1765504319.8638337, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "d3bdf726-8a14-4a11-9f7b-a0d5d658ed3a"}}
+{"ts": 1765504319.8638337, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "d3bdf726-8a14-4a11-9f7b-a0d5d658ed3a", "status": "failed"}}
+{"ts": 1765504319.9677584, "level": "INFO", "msg": "test", "payload": {"ssn": "***REDACTED***", "user": "u"}}
+{"ts": 1765504577.6599777, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "fbc3c7bb-0b3b-4e5c-b927-108a430fe108", "event_id": "df844f23-f099-49c0-bf38-92d753b4a224"}}
+{"ts": 1765504577.6599777, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "fbc3c7bb-0b3b-4e5c-b927-108a430fe108", "status": "scheduled"}}
+{"ts": 1765504579.6761317, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "1b5c76ac-a0f8-4224-8958-7f561574efea", "event_id": "66e5f4a7-06a3-45bc-acaa-998fb58edc42"}}
+{"ts": 1765504579.6813471, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "1b5c76ac-a0f8-4224-8958-7f561574efea", "status": "scheduled"}}
+{"ts": 1765504579.6813471, "level": "INFO", "msg": "idempotent_replay", "payload": {"idempotency_key": "idem-abc-123", "appointment_id": "1b5c76ac-a0f8-4224-8958-7f561574efea"}}
+{"ts": 1765504583.7118895, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "b6e2d375-17c3-4713-9f9e-b6d03604a631", "error": "HTTPConnectionPool(host='localhost', port=5001): Read timed out. (read timeout=2)"}}
+{"ts": 1765504583.7138822, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "b6e2d375-17c3-4713-9f9e-b6d03604a631", "status": "failed"}}
+{"ts": 1765504585.7166574, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "58b048cd-33b5-47d4-9cc9-e17b072b23b5", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765504585.7166574, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "58b048cd-33b5-47d4-9cc9-e17b072b23b5", "status": "failed"}}
+{"ts": 1765504587.7432244, "level": "INFO", "msg": "calendar_scheduled", "payload": {"appointment_id": "04297f33-bea4-4eae-bb44-3caf11a154e0", "event_id": "3c248db8-ab0a-47bf-8e27-b426dac4b47a"}}
+{"ts": 1765504587.7432244, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "04297f33-bea4-4eae-bb44-3caf11a154e0", "status": "scheduled"}}
+{"ts": 1765504589.7784693, "level": "INFO", "msg": "appointment_canceled", "payload": {"appointment_id": "04297f33-bea4-4eae-bb44-3caf11a154e0"}}
+{"ts": 1765504591.7941701, "level": "ERROR", "msg": "calendar_failed", "payload": {"appointment_id": "c36904d8-e1fc-49e6-a218-e7968e73e902", "error": "500 Server Error: INTERNAL SERVER ERROR for url: http://localhost:5001/events"}}
+{"ts": 1765504591.7951713, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "c36904d8-e1fc-49e6-a218-e7968e73e902", "status": "failed"}}
+{"ts": 1765504591.796169, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "b8187edc-5194-4bc1-8175-46af283c3f06"}}
+{"ts": 1765504591.7971754, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "b8187edc-5194-4bc1-8175-46af283c3f06", "status": "failed"}}
+{"ts": 1765504591.7981677, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "09db05ab-65bb-4617-905e-e7bf117f9c74"}}
+{"ts": 1765504591.7991686, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "09db05ab-65bb-4617-905e-e7bf117f9c74", "status": "failed"}}
+{"ts": 1765504591.8001752, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "0f66707a-9b84-46da-b961-07a926d9a94f"}}
+{"ts": 1765504591.8001752, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "0f66707a-9b84-46da-b961-07a926d9a94f", "status": "failed"}}
+{"ts": 1765504591.801174, "level": "WARN", "msg": "circuit_open", "payload": {"appointment_id": "4508da5a-672c-4838-9850-be607c5e4f44"}}
+{"ts": 1765504591.801174, "level": "INFO", "msg": "appointment_created", "payload": {"appointment_id": "4508da5a-672c-4838-9850-be607c5e4f44", "status": "failed"}}
+{"ts": 1765504591.904833, "level": "INFO", "msg": "test", "payload": {"ssn": "***REDACTED***", "user": "u"}}

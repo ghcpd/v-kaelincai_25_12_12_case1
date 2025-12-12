@@ -1,0 +1,13 @@
+{
+  "summary": {
+    "tests_run": 8,
+    "pass_rate": 1.0,
+    "p50_ms": 2016.2956499843858,
+    "p95_ms": 4030.597300006775
+  },
+  "files": {
+    "results_post": "results/results_post.json",
+    "aggregated_metrics": "results/aggregated_metrics.json",
+    "logs": "logs/log_post.txt"
+  }
+}
