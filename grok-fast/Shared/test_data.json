@@ -1,0 +1,82 @@
+[
+  {
+    "id": "apt-001",
+    "description": "Doctor appointment - healthy path",
+    "request": {
+      "patient_id": "pat-123",
+      "doctor_id": "doc-456",
+      "appointment_time": "2025-12-15T10:00:00Z",
+      "reason": "Annual checkup"
+    },
+    "expected_response": {
+      "appointment_id": "apt-001",
+      "status": "confirmed",
+      "confirmation_code": "CONF-12345"
+    },
+    "idempotency_key": "idem-001"
+  },
+  {
+    "id": "apt-002",
+    "description": "Double booking attempt - conflict",
+    "request": {
+      "patient_id": "pat-789",
+      "doctor_id": "doc-456",
+      "appointment_time": "2025-12-15T10:00:00Z",
+      "reason": "Consultation"
+    },
+    "expected_response": {
+      "error": "Time slot unavailable",
+      "code": "CONFLICT"
+    },
+    "idempotency_key": "idem-002"
+  },
+  {
+    "id": "apt-003",
+    "description": "Retry after timeout",
+    "request": {
+      "patient_id": "pat-999",
+      "doctor_id": "doc-456",
+      "appointment_time": "2025-12-15T14:00:00Z",
+      "reason": "Follow-up"
+    },
+    "expected_response": {
+      "appointment_id": "apt-003",
+      "status": "confirmed"
+    },
+    "idempotency_key": "idem-003",
+    "simulate_timeout": true
+  },
+  {
+    "id": "apt-004",
+    "description": "Idempotent retry",
+    "request": {
+      "patient_id": "pat-123",
+      "doctor_id": "doc-456",
+      "appointment_time": "2025-12-16T09:00:00Z",
+      "reason": "Checkup"
+    },
+    "expected_response": {
+      "appointment_id": "apt-004",
+      "status": "confirmed"
+    },
+    "idempotency_key": "idem-001",
+    "is_retry": true
+  },
+  {
+    "id": "apt-005",
+    "description": "Circuit breaker activation",
+    "request": {
+      "patient_id": "pat-555",
+      "doctor_id": "doc-456",
+      "appointment_time": "2025-12-17T11:00:00Z",
+      "reason": "Emergency"
+    },
+    "expected_response": {
+      "error": "Service temporarily unavailable",
+      "code": "CIRCUIT_OPEN"
+    },
+    "idempotency_key": "idem-005",
+    "simulate_failures": 5
+  }
+]</content>
+<parameter name="filePath">c:\BugBash\workSpace1\grok-fast\requirements.txt
