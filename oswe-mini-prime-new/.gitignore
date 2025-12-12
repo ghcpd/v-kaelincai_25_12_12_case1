@@ -1,0 +1,58 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Logs and generated results
+logs/
+results/
+*.log
+*.out
+
+# Generated data & mocks
+data/
+mocks/
+Shared/
+
+# Database dumps
+test.db
+*.sqlite
+*.db
+
+# Scripts outputs
+nohup.out
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
